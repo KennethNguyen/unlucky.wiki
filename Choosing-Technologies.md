@@ -1,0 +1,24 @@
+## Front End
+* **React** - My most comfortable front end framework and makes developing web apps so much easier as opposed to vanilla HTML/CSS/JavaScript. Also has a lot of libraries and tools that I am interested in working with, and a huge community support for issues and errors.
+* **TypeScript** - I wanted to work with TypeScript to see if there would be a noticeable difference in development and with testing for errors and edge cases. Working with TypeScript for the first time in a somewhat complex project with React, Redux, and Promises made the experience much more confusing because of the exposure to a lot more types. As a solo developer, I think TypeScript was not very beneficial and actually slowed down my progress because I knew exactly how everything worked and the input and output of all the functions. I can see this being more useful for large code-bases and super complex applications with a lot of components and state management.
+* **Redux/Redux Toolkit** - I hear Redux being mentioned everywhere so I wanted to work with it and try a new React state management library (I usually opt for Context API + useReducer). Redux Toolkit made learning Redux much easier and was similar to my old way of managing React state. My favorite parts about Redux Toolkit would be the Redux DevTools web extension to keep track of when actions are dispatched and the current state after a dispatch, being able to make immutable updates with Immer, and handling async functions based on the status of the return value (loading, fulfilled, or rejected).
+* **Chakra-UI** - I liked the way the components were styled, the dark theme offered, and the preach for accessibility from the developer of the library. 
+* **Axios** - Automatic JSON transformed data, simpler syntax, and I was more familiar with it over `fetch()`
+
+## Back End
+* **Node.js** - I've been learning JavaScript, Express, and MongoDB so I wanted to build a RESTful back end server with this stack 
+* **Express** - Helps build Node.js back end a lot faster by abstracting and simplifying HTTP utility methods and middleware
+* **Mongoose** - ODM (Object Document Mapper) to abstract validation, casting, and writing business logic for MongoDB
+* **MongoDB** - NoSQL document database
+* **Bcryptjs** - NPM package to hash and salt a password so my database isn't storing plaintext passwords. This was cool to learn about making database documents a little bit more secure if they include sensitive information.
+* **JSON Web Token** - Used for user authentication. There is a big debate about where to store JWT tokens but I opted to store a user's JWT in local storage on the front end. This method was fast and the data for this application is not critical or super sensitive so if someone wants to steal a user's JWT via XSS, they won't get much. 
+
+## UI/UX
+* **Figma** - I wanted to try out Figma to create UI/UX mockups for my app and this was my first time using it. Usually, for my projects I make some sketches on paper for the design of my application and roll with choosing color schemes and specific UI component designs as I develop the application. This becomes time consuming when I constantly change the colors of my components to see what colors work well and what doesn't, and if I decide to scrape a working component implementation because there was a better design I thought of after. Figma made this a lot easier because I can see exactly what components I will be designing and implementing, I can copy and paste components and make minimal alterations (like colors or rearranging layouts) to see what looks best side-by-side, and more.
+
+## Hosting
+* **Netlify** - Used to host my React front end. Netlify has a fast and seamless hosting process for front end applications and I took advantage of that for my project. Netlify also has the application running 24/7 so there isn't a long loading time when a user visits the website.
+* **Heroku** - Used to host my back end server. As a learning project, I opted for the Free dyno tier and this deployed server will sleep after 30 minutes of inactivity. So the first request, if the server is asleep, will be considerably longer. I added in loading messages and loading spinners so the user would see that their actions are taking some time to execute instead of wondering if the buttons were broken.
+
+## Project Management
+* **Notion** - Used to document my notes and progress with the development of Unlucky. I also used the Kanban Board template from Notion to track what I completed, still need to do, and haven't done yet. If I was working in a team or in a SCRUM/AGILE environment, I would have used Jira. 
